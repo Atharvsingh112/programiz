@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Python Online Compiler - Programiz Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="top-left">
+    <span class="logo">Programiz</span>
+    <span class="subtitle">Python Online Compiler</span>
+  </div>
+
+  <div class="top-center">
+    <span>Skip CTRL+S with auto-save in a licensed plan.</span>
+    <button class="learn">Learn more</button>
+  </div>
+
+  <div class="top-right">
+    <button class="pro" onclick="goToLab()">Programiz PRO ›</button>
+  </div>
+</div>
+
+<!-- MAIN APP -->
+<div class="app">
+
+  <!-- LEFT SIDEBAR -->
+  <div class="sidebar">
+    <div class="lang active">🐍</div>
+    <div class="lang">R</div>
+    <div class="lang">🗄</div>
+    <div class="lang">HTML</div>
+    <div class="lang">☕</div>
+    <div class="lang">C</div>
+    <div class="lang">JS</div>
+    <div class="lang">TS</div>
+  </div>
+
+  <!-- WORKSPACE -->
+  <div class="workspace">
+
+    <!-- TOOLBAR -->
+    <div class="toolbar">
+      <span class="filename">main.py</span>
+
+      <div class="toolbar-icons">
+        <button>⛶</button>
+        <button>☀</button>
+        <button>🔗</button>
+        <button class="run" onclick="runCode()">Run</button>
+      </div>
+
+      <div class="output-label">
+        Output
+        <button class="clear" onclick="clearOutput()">Clear</button>
+      </div>
+    </div>
+
+    <!-- EDITOR AREA -->
+    <div class="editor-area">
+
+      <!-- CODE -->
+      <div class="editor">
+        <div class="lines">1</div>
+        <textarea id="code"></textarea>
+      </div>
+
+      <!-- OUTPUT -->
+      <div class="output" id="output"></div>
+
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
